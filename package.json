@@ -1,0 +1,26 @@
+{
+  "name": "orbis",
+  "version": "1.0.0",
+  "description": "A spontaneous travel ecosystem that eliminates decision paralysis",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "client": "npm start --prefix client",
+    "dev:full": "concurrently \"npm run dev\" \"npm run client\""
+  },
+  "dependencies": {
+    "@googlemaps/google-maps-services-js": "^3.3.42",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "mongoose": "^7.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.1",
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["travel", "planning", "mystery", "itinerary", "decision-paralysis"],
+  "author": "Team Synk (AM Hacks) — Vania Mangla, Ridima Agarwal, Anisa Gupta",
+  "license": "MIT"
+}
